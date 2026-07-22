@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mensageria.Api/Mensageria.Api.csproj" />
+    <Project Path="src/Mensageria.Blazor/Mensageria.Blazor.csproj" />
+    <Project Path="src/Mensageria.Dominio/Mensageria.Dominio.csproj" />
+    <Project Path="src/Mensageria.Infra/Mensageria.Infra.csproj" />
+    <Project Path="src/Mensageria.Mensageria/Mensageria.Mensageria.csproj" />
+    <Project Path="src/Mensageria.Worker/Mensageria.Worker.csproj" />
+  </Folder>
+</Solution>
